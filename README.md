@@ -5,7 +5,7 @@ outputs, and an ordinary zip that the stock actions, `gh run download` and the b
 
 ```diff
 - - uses: actions/upload-artifact@v7
-+ - uses: company-play/upload-artifact@v1
++ - uses: company-play/upload-artifact@v1.0.0
 ```
 
 This repository is a release of [fast-artifact](https://github.com/company-play/fast-artifact): the
